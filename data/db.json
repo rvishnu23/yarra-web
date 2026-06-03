@@ -1,0 +1,422 @@
+{
+  "schools": [
+    {
+      "id": "school-svsss-mpvd7u0x",
+      "name": "SVSSS",
+      "city": "Bengaluru",
+      "board": "CBSE",
+      "type": "K-12",
+      "contact": "vishnuaravindhr@gmail.com",
+      "status": "Active",
+      "membershipExpiry": "2027-05-18",
+      "achievements": []
+    },
+    {
+      "id": "school-winchester-school-mpockp3g",
+      "name": "winchester school",
+      "city": "Bengaluru",
+      "board": "IGCSE",
+      "type": "K-12",
+      "contact": "chelliumashankar1@gmail.com",
+      "earlyYears": true,
+      "status": "Payment pending",
+      "membershipExpiry": "",
+      "achievements": []
+    }
+  ],
+  "users": [
+    {
+      "id": "user-school-admin-vishnuaravindhr-gmail-com",
+      "email": "vishnuaravindhr@gmail.com",
+      "name": "SVSSS Admin",
+      "role": "School Admin",
+      "schoolId": "school-svsss-mpvd7u0x",
+      "vendorId": null,
+      "status": "Active",
+      "invitedAt": "2026-06-01T15:30:20.481Z"
+    },
+    {
+      "id": "user-school-admin-chelliumashankar1-gmail-com",
+      "email": "chelliumashankar1@gmail.com",
+      "name": "winchester school Admin",
+      "role": "School Admin",
+      "schoolId": "school-winchester-school-mpockp3g",
+      "vendorId": null,
+      "status": "Invited",
+      "invitedAt": "2026-05-27T17:37:57.773Z"
+    },
+    {
+      "id": "user-vendor-vendor-gmail-com",
+      "email": "vendor@gmail.com",
+      "name": "vendor",
+      "role": "Vendor",
+      "schoolId": null,
+      "vendorId": null,
+      "status": "Active",
+      "invitedAt": "2026-05-24T17:25:21.640Z"
+    },
+    {
+      "id": "user-admin-gmail-com",
+      "email": "admin@gmail.com",
+      "name": "admin",
+      "role": "Super Admin",
+      "schoolId": null,
+      "vendorId": null,
+      "status": "Active",
+      "invitedAt": "2026-05-24T08:09:19.626Z"
+    }
+  ],
+  "students": [],
+  "teachers": [],
+  "vendors": [
+    {
+      "id": "vendor-learngrid",
+      "name": "vendor Store",
+      "category": "EdTech",
+      "contact": "vendor@gmail.com",
+      "offer": "Marketplace seller storefront",
+      "status": "Approved",
+      "featured": false
+    }
+  ],
+  "events": [
+    {
+      "id": "event-gform-builder-student-verification-mpjznmgs",
+      "title": "GForm Builder Student Verification",
+      "type": "Workshop",
+      "scope": "Inter school",
+      "schoolId": "school-greenfield",
+      "format": "Hybrid",
+      "date": "2026-08-11",
+      "host": "School Admin",
+      "capacity": 30,
+      "registered": 1,
+      "paid": false,
+      "fee": 0,
+      "description": "",
+      "venue": "",
+      "startTime": "",
+      "endTime": "",
+      "eligibility": "",
+      "registrationDeadline": "",
+      "coordinatorName": "admin@gmail.com",
+      "coordinatorEmail": "admin@gmail.com",
+      "registrationQuestions": [
+        {
+          "id": "q-name",
+          "label": "Student full name",
+          "type": "short",
+          "required": true,
+          "options": [],
+          "accept": ""
+        },
+        {
+          "id": "q-choice",
+          "label": "Meal preference",
+          "type": "dropdown",
+          "required": true,
+          "options": [
+            "Veg",
+            "Non-veg"
+          ],
+          "accept": ""
+        },
+        {
+          "id": "q-file",
+          "label": "Upload consent form",
+          "type": "file",
+          "required": false,
+          "options": [],
+          "accept": ".pdf,.doc,.docx"
+        }
+      ],
+      "recording": false,
+      "materials": false
+    },
+    {
+      "id": "event-gform-builder-verification-mpjzmxon",
+      "title": "GForm Builder Verification",
+      "type": "Workshop",
+      "scope": "Intra school",
+      "schoolId": "school-greenfield",
+      "format": "Hybrid",
+      "date": "2026-08-10",
+      "host": "School Admin",
+      "capacity": 30,
+      "registered": 0,
+      "paid": false,
+      "fee": 0,
+      "description": "",
+      "venue": "",
+      "startTime": "",
+      "endTime": "",
+      "eligibility": "",
+      "registrationDeadline": "",
+      "coordinatorName": "admin@gmail.com",
+      "coordinatorEmail": "admin@gmail.com",
+      "registrationQuestions": [
+        {
+          "id": "q-name",
+          "label": "Student full name",
+          "type": "short",
+          "required": true,
+          "options": [],
+          "accept": ""
+        },
+        {
+          "id": "q-choice",
+          "label": "Meal preference",
+          "type": "dropdown",
+          "required": true,
+          "options": [
+            "Veg",
+            "Non-veg"
+          ],
+          "accept": ""
+        },
+        {
+          "id": "q-file",
+          "label": "Upload consent form",
+          "type": "file",
+          "required": false,
+          "options": [],
+          "accept": ".pdf,.doc,.docx"
+        }
+      ],
+      "recording": false,
+      "materials": false
+    },
+    {
+      "id": "event-debug-inter-mpjj5sp7",
+      "title": "Debug Inter",
+      "type": "Competition",
+      "format": "Hybrid",
+      "date": "2026-06-03",
+      "host": "SBOA JC",
+      "capacity": 10,
+      "registered": 0,
+      "paid": true,
+      "recording": false,
+      "materials": false
+    },
+    {
+      "id": "event-paid-inter-test-mpjj58it",
+      "title": "Paid Inter Test",
+      "type": "Competition",
+      "format": "Hybrid",
+      "date": "2026-06-02",
+      "host": "SBOA JC",
+      "capacity": 10,
+      "registered": 0,
+      "paid": true,
+      "recording": false,
+      "materials": false
+    },
+    {
+      "id": "event-intra-test-meet-mpjj551z",
+      "title": "Intra Test Meet",
+      "type": "Workshop",
+      "format": "Virtual",
+      "date": "2026-06-01",
+      "host": "SBOA JC",
+      "capacity": 10,
+      "registered": 1,
+      "paid": false,
+      "recording": false,
+      "materials": false
+    },
+    {
+      "id": "event-ai-seminar-mpjgu2g1",
+      "title": "AI seminar",
+      "type": "Workshop",
+      "format": "Virtual",
+      "date": "2026-06-24",
+      "host": "SBOA JC",
+      "capacity": 20,
+      "registered": 0,
+      "paid": true,
+      "recording": false,
+      "materials": false
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "exchange-item-mpvdyhx9",
+      "type": "Teacher",
+      "subject": "",
+      "duration": "",
+      "fromSchool": "SVSSS",
+      "fromSchoolId": "school-svsss-mpvd7u0x",
+      "reviewSchoolId": "",
+      "reviewSchool": "",
+      "status": "Open"
+    },
+    {
+      "id": "exchange-item-mpvdwrqq",
+      "type": "Teacher",
+      "subject": "",
+      "duration": "",
+      "fromSchool": "SVSSS",
+      "fromSchoolId": "school-svsss-mpvd7u0x",
+      "reviewSchoolId": "",
+      "reviewSchool": "",
+      "status": "Open"
+    },
+    {
+      "id": "exchange-career-counselling-mpvd4tjj",
+      "title": "career counselling",
+      "type": "Student",
+      "subject": "GR 12",
+      "duration": "2 days",
+      "fromSchool": "winchester school",
+      "status": "Open"
+    }
+  ],
+  "content": [],
+  "promotions": [],
+  "teacherResources": [],
+  "reviewCycles": [],
+  "notifications": [
+    {
+      "id": "note-svsss-payment-superadmin-mpvdds9j",
+      "audience": "Super Admin",
+      "title": "Payment received for SVSSS. Membership activated.",
+      "unread": false,
+      "createdAt": "2026-06-01T15:34:58.135Z"
+    },
+    {
+      "id": "note-svsss-payment-schooladmin-mpvdds9j",
+      "audience": "School Admin",
+      "title": "Payment received for SVSSS. Membership activated. School Admin access is active for vishnuaravindhr@gmail.com.",
+      "unread": false,
+      "createdAt": "2026-06-01T15:34:58.135Z"
+    },
+    {
+      "id": "note-svsss-admin-invite-superadmin-mpvd7u0x",
+      "audience": "Super Admin",
+      "title": "School Admin invite prepared for SVSSS: vishnuaravindhr@gmail.com.",
+      "unread": false,
+      "createdAt": "2026-06-01T15:30:20.481Z"
+    },
+    {
+      "id": "note-svsss-admin-invite-schooladmin-mpvd7u0x",
+      "audience": "School Admin",
+      "title": "Your Yarra access is ready for SVSSS. Sign in with vishnuaravindhr@gmail.com.",
+      "unread": false,
+      "createdAt": "2026-06-01T15:30:20.481Z"
+    },
+    {
+      "id": "note-winchester-school-admin-invite-superadmin-mpockp3h",
+      "audience": "Super Admin",
+      "title": "School Admin invite prepared for winchester school: chelliumashankar1@gmail.com.",
+      "unread": false,
+      "createdAt": "2026-05-27T17:37:57.773Z"
+    },
+    {
+      "id": "note-winchester-school-admin-invite-schooladmin-mpockp3h",
+      "audience": "School Admin",
+      "title": "Your Yarra access is ready for winchester school. Sign in with chelliumashankar1@gmail.com.",
+      "unread": false,
+      "createdAt": "2026-05-27T17:37:57.773Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-svsss-mpvd7u0x",
+      "schoolId": "school-svsss-mpvd7u0x",
+      "type": "Membership",
+      "amount": 1,
+      "status": "Paid",
+      "invoice": "YAARA-INV-1002",
+      "method": "Razorpay emailed link",
+      "gatewayPaymentId": "",
+      "gatewayOrderId": "order_SwPusJOeRtTvDF",
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "pay-winchester-school-mpockp3h",
+      "schoolId": "school-winchester-school-mpockp3g",
+      "type": "Membership",
+      "amount": 1,
+      "status": "Payment link sent",
+      "invoice": "YAARA-INV-1009",
+      "method": "Razorpay emailed link",
+      "gatewayPaymentId": "",
+      "gatewayOrderId": "order_SuTQ4DQ3ZrNGgw",
+      "createdAt": "2026-05-27"
+    }
+  ],
+  "eventRegistrations": [],
+  "uploadHistory": [
+    {
+      "uploadType": "staff_roster",
+      "fileName": "api-staff-check.xlsx",
+      "recordCount": 1,
+      "errorCount": 0,
+      "status": "COMPLETED",
+      "createdAt": "24/05/26, 1:59:51 pm"
+    },
+    {
+      "uploadType": "student_roster",
+      "fileName": "student_roster_template.xlsx",
+      "recordCount": 1,
+      "errorCount": 0,
+      "status": "COMPLETED",
+      "createdAt": "24/05/26, 1:10:33 pm"
+    }
+  ],
+  "leadershipThreads": [
+    {
+      "id": "leader-thread-principal-roundtable-student-wellbeing-mpk149fu",
+      "title": "Principal Roundtable: Student Wellbeing",
+      "prompt": "What student wellbeing signals need consortium-level support?",
+      "forumDate": "2026-06-15",
+      "author": "vishnuaravindhr@gmail.com",
+      "schoolId": "school-sboa-jc-mpioikcy",
+      "schoolName": "sboa jc",
+      "replies": [
+        {
+          "id": "leader-reply-we-can-compare-attendance-and-counselling-referr-mpk14cwp",
+          "text": "We can compare attendance and counselling referral trends.",
+          "author": "vishnuaravindhr@gmail.com",
+          "role": "School Admin",
+          "createdAt": "2026-05-24T17:06:15.001Z"
+        }
+      ],
+      "takeaways": [
+        {
+          "id": "takeaway-share-one-anonymized-insight-per-school-before-t-mpk14gdi",
+          "text": "Share one anonymized insight per school before the forum.",
+          "author": "vishnuaravindhr@gmail.com",
+          "createdAt": "2026-05-24T17:06:19.494Z"
+        },
+        {
+          "id": "takeaway-create-a-shared-monthly-wellbeing-pulse-mpk149fu",
+          "text": "Create a shared monthly wellbeing pulse.",
+          "author": "vishnuaravindhr@gmail.com",
+          "createdAt": "2026-05-24T17:06:10.506Z"
+        }
+      ],
+      "createdAt": "2026-05-24T17:06:10.506Z"
+    }
+  ],
+  "vendorProducts": [
+    {
+      "id": "product-stem-robotics-kit-mpk1ufpf",
+      "vendorId": "vendor-learngrid",
+      "vendorName": "vendor Store",
+      "name": "STEM Robotics Kit",
+      "category": "EdTech",
+      "description": "Hands-on robotics starter kit for classrooms.",
+      "price": 2499,
+      "stock": 23,
+      "audience": "Students",
+      "delivery": "School pickup",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "status": "Active",
+      "rating": 4.5,
+      "createdAt": "2026-05-24T17:26:31.683Z"
+    }
+  ],
+  "marketOrders": []
+}
